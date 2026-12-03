@@ -1,17 +1,17 @@
 ---
-title: "Oriented-Det v0.2.0 — Rotated FCOS, decoded rIoU, and a four-family zoo"
+title: "Train Rotated FCOS with decoded polygon IoU"
 author: "Jeff Faudi"
 date: 2026-08-28T09:00:00+07:00
 lastmod: 2026-10-12T06:30:00+07:00
 
-description: "Oriented-det v0.2.0 is on PyPI — Rotated FCOS joins the zoo as the balanced one-stage detector, with a decoded rIoU 1× Hub checkpoint at 73.07% official DOTA Task 1, and the same Apache 2.0 stack."
+description: "Train Rotated FCOS with decoded polygon IoU. Official DOTA Task 1 is 73.07%. The weight is in oriented-det 0.2.0."
 
 image: "/posts/img/2026-08-28_oriented-det_v0_2_0_pr_curve.png"
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release", "rotated-fcos", "pretrained-models"]
 
-subtitle: "pip install oriented-det==0.2.0"
+subtitle: "Decoded polygon IoU. Official Task 1 73.07%."
 ---
 
 Six weeks after [v0.1.1](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/), [**Oriented-Det v0.2.0**](https://github.com/DL4EO/oriented-det/releases/tag/v0.2.0) is on [PyPI](https://pypi.org/project/oriented-det/0.2.0/) and tagged on GitHub. The headline is a new detector family: **Rotated FCOS**, an anchor-free single-stage model that sits in the zoo as the **balanced** pick — close to Rotated Faster R-CNN accuracy, without a region proposal network.
@@ -140,8 +140,8 @@ v0.2 closed the “four ResNet-FPN detectors on DOTA” chapter. That chapter’
 - **Documentation**: [dl4eo.github.io/oriented-det](https://dl4eo.github.io/oriented-det/)
 - **Pretrained zoo**: [huggingface.co/dl4eo/oriented-det-pretrained](https://huggingface.co/dl4eo/oriented-det-pretrained)
 - **FCOS recipes**: [configs/rotated_fcos](https://github.com/DL4EO/oriented-det/tree/main/configs/rotated_fcos)
-- **Previous release**: [Oriented-Det v0.1.1](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/)
-- **Next:** [Oriented-Det v0.3.1](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) · [Rotated FCOS vs Oriented R-CNN on macOS](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/)
+- **Previous:** [Read the DOTA zoo: accuracy, throughput, and which weight to download](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/)
+- **Next:** [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) · [Rotated FCOS vs Oriented R-CNN on macOS](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/)
 
 * * *
 #### Written on August 28, 2026 by Jeff Faudi.

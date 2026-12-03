@@ -1,18 +1,16 @@
 ---
-title: "Oriented-det is coming: sovereign oriented detection for EO"
+title: "Why a sovereign oriented detector for Earth observation"
 author: "Jeff Faudi"
 date: 2026-05-28T09:00:00+07:00
 lastmod: 2026-10-09T08:30:00+07:00
 
-description: "A sovereign, Apache-licensed oriented detection stack for EO. The June 2026 release shipped as v0.1.0; this note is the motivation, and the series index is the map."
+description: "Why Earth observation needs an on-prem, Apache-2.0 oriented detector: sovereignty, a clear license, and a short path from dataset to deployment."
 
 series: ["oriented-det"]
 tags: ["oriented-det", "announcement"]
 
-subtitle: ""
+subtitle: "On-prem, Apache 2.0, from dataset to detector."
 ---
-
-## Oriented-det is coming.
 
 Oriented-det is a new offering for teams who need **oriented object detection** in Earth Observation (ships, aircrafts, vehicles) with a strong focus on **sovereignty**, **license clarity**, and **time‑to‑deployment**.
 

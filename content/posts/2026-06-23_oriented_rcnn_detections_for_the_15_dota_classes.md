@@ -140,7 +140,7 @@ Each illustration highlights one DOTA class. The goal is not to claim perfect pr
 - [DOTA dataset page: image source, usage license, and object categories](https://captain-whu.github.io/DOTA/dataset.html)
 - [Google Earth terms of use](https://www.google.com/permissions/geoguidelines.html)
 - [oriented-det on GitHub](https://github.com/DL4EO/oriented-det)
-- **Previous post**: [Oriented-Det v0.1.0 is out](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
+- **Previous post**: [What oriented-det covers: geometry, three detectors, and a training loop](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
 - **Next:** [Oriented object detection on macOS, in pure Python](/posts/2026-06-25_oriented_object_detection_on_macos_in_pure_python/)
 
 * * *

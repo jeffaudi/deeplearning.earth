@@ -149,7 +149,7 @@ What we can state without hedging: **oriented-det’s Apache 2.0 license is the 
 - [HRSC2016 paper (ICPRAM 2017)](https://www.scitepress.org/Papers/2017/61206/)
 - [Pretrained zoo](https://huggingface.co/dl4eo/oriented-det-pretrained) — research checkpoints
 - [DL4EO](https://www.dl4eo.com/) · [contact@dl4eo.com](mailto:contact@dl4eo.com)
-- **Previous:** [A static demo of three oriented detectors](/posts/2026-09-06_oriented_det_optical_satellite_demo/) · [Oriented-det is coming](/posts/2026-05-28_introducing_oriented-det_sovereign_oriented_object_detection_for_eo/)
+- **Previous:** [A static demo of three oriented detectors](/posts/2026-09-06_oriented_det_optical_satellite_demo/) · [Why a sovereign oriented detector for Earth observation](/posts/2026-05-28_introducing_oriented-det_sovereign_oriented_object_detection_for_eo/)
 
 * * *
 #### Written on September 10, 2026 by Jeff Faudi.

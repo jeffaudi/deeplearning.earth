@@ -1,5 +1,5 @@
 ---
-title: "HRSC2016 in oriented-det — recipes, trains, and a held-out 90.41%"
+title: "Train a ship detector on HRSC2016"
 author: "Jeff Faudi"
 date: 2026-09-13T16:00:00+07:00
 lastmod: 2026-09-21T12:00:00+07:00
@@ -172,8 +172,8 @@ Eval reports (per-class AP is one row: `ship`): [`oriented_rcnn_hrsc2016_le90_3x
 - [oriented-det on GitHub](https://github.com/DL4EO/oriented-det) · [PyPI](https://pypi.org/project/oriented-det/) · [docs — HRSC2016](https://dl4eo.github.io/oriented-det/user-guide/data/#hrsc2016)
 - [Pretrained zoo](https://huggingface.co/dl4eo/oriented-det-pretrained)
 - [HRSC2016 paper (ICPRAM 2017)](https://www.scitepress.org/Papers/2017/61206/)
-- **Previous:** [Apache 2.0 covers oriented-det. It does not cover DOTA or HRSC.](/posts/2026-09-10_oriented_det_apache_license_versus_dota/) · [Oriented-Det v0.2.0](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
-- **Next:** [Lessons learned on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/) · [Oriented-Det v0.3.1](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- **Previous:** [Apache 2.0 covers oriented-det. It does not cover DOTA or HRSC.](/posts/2026-09-10_oriented_det_apache_license_versus_dota/) · [Train Rotated FCOS with decoded polygon IoU](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
+- **Next:** [Lessons learned on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/) · [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
 
 * * *
 #### Written on September 13, 2026 by Jeff Faudi.

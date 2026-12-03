@@ -1,15 +1,15 @@
 ---
-title: "Oriented-Det v0.4.2 — YOLO-OBB, 77.80% Task 1"
+title: "Train YOLO-OBB on DOTA from a COCO trunk"
 author: "Jeff Faudi"
 date: 2026-11-23T06:00:00+07:00
 lastmod: 2026-11-23T06:00:00+07:00
 
-description: "Oriented-det v0.4.2 is on PyPI — native YOLO-OBB S at 77.80% official DOTA Task 1 (AP75 52.13), top of the zoo, trained 12× from a COCO trunk."
+description: "Train YOLO-OBB S 12× from a COCO trunk. Official DOTA Task 1 is 77.80% (AP75 52.13). The weight is in oriented-det 0.4.2."
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release", "yolo-obb", "dota", "pretrained-models"]
 
-subtitle: "pip install oriented-det==0.4.2"
+subtitle: "12× from a COCO trunk. Official Task 1 77.80%."
 ---
 
 [**Oriented-Det v0.4.2**](https://github.com/DL4EO/oriented-det/releases/tag/v0.4.2) ships the detector that sits at the top of the DOTA zoo: **YOLO-OBB**.

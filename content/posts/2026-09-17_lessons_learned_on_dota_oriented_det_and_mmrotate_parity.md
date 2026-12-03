@@ -51,8 +51,8 @@ MMRotate trains that geometry with CUDA rotated IoU in the regression loss. Orie
 
 Visual quality on a harbor tile does not imply IoU ≥ 0.5. If the canary classes are ships and harbors, look at GT-alignment stats before you add an anchor scale.
 
-- **Previous:** [HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [Oriented-Det v0.2.0](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
-- **Next:** [Oriented-Det v0.3.1](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) (21 Sep)
+- **Previous:** [Train a ship detector on HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [Train Rotated FCOS with decoded polygon IoU](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
+- **Next:** [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) (21 Sep)
 
 * * *
 #### Written on September 17, 2026 by Jeff Faudi.

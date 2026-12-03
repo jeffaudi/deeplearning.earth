@@ -1,17 +1,17 @@
 ---
-title: "Oriented-Det v0.3.1 — four datasets, ONNX, and RetinaNet OBB"
+title: "Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID"
 author: "Jeff Faudi"
 date: 2026-09-21T09:00:00+07:00
 lastmod: 2026-10-12T06:30:00+07:00
 
-description: "Oriented-det v0.3.1 is on PyPI — native HRSC2016, FAIR1M, SSDD, and HRSID loaders, HRSC Hub 3× zoo, DOTA advertised from 1×, RetinaNet Hub OBB, and ONNX export."
+description: "Native loaders and training results for HRSC2016, FAIR1M, SSDD, and HRSID, plus ONNX export. Shipped in oriented-det 0.3.1."
 
 image: "/posts/img/2026-09-21_v03_four_datasets_collage.jpg"
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release", "hrsc2016", "fair1m", "ssdd", "hrsid", "onnx", "pretrained-models"]
 
-subtitle: "pip install oriented-det==0.3.1"
+subtitle: "Four native loaders. HRSC on the Hub."
 ---
 
 Three weeks after [v0.2.0](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/), [**Oriented-Det v0.3.1**](https://github.com/DL4EO/oriented-det/releases/tag/v0.3.1) is on [PyPI](https://pypi.org/project/oriented-det/0.3.1/) and tagged on GitHub. This is the **dataset + deploy** chapter (0.3.0) plus a same-day patch: Rotated RetinaNet Hub is **OBB**, `odet export` is a first-class CLI, and deploy sidecars match Hub class lists. The four ResNet-FPN detector families stay. What landed is four native loaders, an HRSC Hub 3× zoo, a DOTA zoo you should advertise from **1×**, and ONNX export.
@@ -104,7 +104,7 @@ The speed-tier follow-up shipped as [**Oriented-Det v0.4.0**](/posts/2026-10-10_
 - **PyPI**: [pypi.org/project/oriented-det/0.3.1](https://pypi.org/project/oriented-det/0.3.1/)
 - **Documentation**: [dl4eo.github.io/oriented-det](https://dl4eo.github.io/oriented-det/)
 - **Pretrained zoo**: [huggingface.co/dl4eo/oriented-det-pretrained](https://huggingface.co/dl4eo/oriented-det-pretrained)
-- **Previous:** [Lessons learned on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/) · [HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [v0.2.0](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
+- **Previous:** [Lessons learned on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/) · [Train a ship detector on HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [Train Rotated FCOS with decoded polygon IoU](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/)
 - **Next:** [FAIR1M](/posts/2026-09-24_fair1m_fine_grained_oriented_detection/) (24 Sep)
 
 * * *

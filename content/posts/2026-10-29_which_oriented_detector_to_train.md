@@ -111,11 +111,11 @@ FCOS writes its score with a sigmoid, so useful scores sit lower. Start the cuto
 ## Links
 
 - [oriented-det on GitHub](https://github.com/DL4EO/oriented-det) · [docs](https://dl4eo.github.io/oriented-det/) · [pretrained zoo](https://huggingface.co/dl4eo/oriented-det-pretrained)
-- **Numbers:** [v0.4.2 YOLO-OBB](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/) · [v0.4.0 RTMDet](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/) · [Task 1 zoo](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/) · [HRSC](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [ProbIoU / Faster R-CNN](/posts/2026-07-10_rotated_faster_rcnn_probiou_dota/)
+- **Numbers:** [Train YOLO-OBB on DOTA from a COCO trunk](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/) · [Train Rotated RTMDet on DOTA](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/) · [Train Rotated FCOS with decoded polygon IoU](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/) · [Train a ship detector on HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/) · [ProbIoU / Faster R-CNN](/posts/2026-07-10_rotated_faster_rcnn_probiou_dota/)
 - **The exception:** [bus lot, MMRotate and OrientedDet](/posts/2026-10-26_mmrotate_faster_rcnn_messy_boxes_on_dota_bus_demo/) · [FCOS vs Oriented R-CNN](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/) · [optical demo, aircraft](/posts/2026-09-06_oriented_det_optical_satellite_demo/)
 - **Read the number:** [le90](/posts/2026-10-19_le90_geometry/) · [Oriented mAP](/posts/2026-10-22_oriented_map/)
 - **Previous:** [Does MMRotate Faster R-CNN also mess up the bus lot?](/posts/2026-10-26_mmrotate_faster_rcnn_messy_boxes_on_dota_bus_demo/)
-- **Next:** [Oriented-Det v0.4.2 — YOLO-OBB](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/) (23 Nov)
+- **Next:** [Train YOLO-OBB on DOTA from a COCO trunk](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/) (23 Nov)
 
 * * *
 #### Written on October 29, 2026 by Jeff Faudi.

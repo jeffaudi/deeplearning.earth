@@ -1,5 +1,5 @@
 ---
-title: "SSDD in oriented-det — optical DOTA to SAR ships in twelve epochs"
+title: "Finetune optical DOTA weights on SSDD SAR ships"
 author: "Jeff Faudi"
 date: 2026-09-28T06:00:00+07:00
 lastmod: 2026-10-08T07:30:00+07:00
@@ -66,8 +66,8 @@ Literature Faster R-CNN on SSDD sits around **~89%** (Guo et al., *Sensors* 2021
 ## Links
 
 - [Official-SSDD](https://github.com/TianwenZhang/Official-SSDD) · [docs — SSDD](https://dl4eo.github.io/oriented-det/user-guide/data/#ssdd)
-- [v0.3 release note](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
-- **Previous:** [FAIR1M](/posts/2026-09-24_fair1m_fine_grained_oriented_detection/) · [v0.3](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- **Previous:** [Train 37 classes on FAIR1M, and how to read 36.70%](/posts/2026-09-24_fair1m_fine_grained_oriented_detection/) · [Train beyond DOTA](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
 - **Next:** [HRSID](/posts/2026-10-01_hrsid_sar_ship_benchmark/) (1 Oct)
 
 * * *

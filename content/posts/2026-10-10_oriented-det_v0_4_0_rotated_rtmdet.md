@@ -1,15 +1,15 @@
 ---
-title: "Oriented-Det v0.4.0 — Rotated RTMDet, 77.60% Task 1"
+title: "Train Rotated RTMDet on DOTA"
 author: "Jeff Faudi"
 date: 2026-10-10T06:00:00+07:00
 lastmod: 2026-10-10T08:00:00+07:00
 
-description: "Oriented-det v0.4.0 is on PyPI — Rotated RTMDet-S at 77.60% official DOTA Task 1 (AP75 52.01), ahead of Oriented R-CNN, with the 3090 Ti training wall and the tiled-inference stitch on that card."
+description: "Train Rotated RTMDet-S on DOTA. Official Task 1 is 77.60% (AP75 52.01), with the training wall on one RTX 3090 Ti. The weight is in oriented-det 0.4.0."
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release", "rtmdet", "dota", "pretrained-models"]
 
-subtitle: "pip install oriented-det==0.4.0"
+subtitle: "3× on one 3090 Ti. Official Task 1 77.60%."
 ---
 
 [**Oriented-Det v0.4.0**](https://github.com/DL4EO/oriented-det/releases/tag/v0.4.0) adds a detector I actually want to train: **Rotated RTMDet**.

@@ -112,7 +112,7 @@ python demo/image_demo.py \
 - [oriented-det on GitHub](https://github.com/DL4EO/oriented-det) · [docs](https://dl4eo.github.io/oriented-det/) · [dl4eo.com](https://dl4eo.com)
 - [MMRotate](https://github.com/open-mmlab/mmrotate)
 - [Pretrained zoo](https://huggingface.co/dl4eo/oriented-det-pretrained)
-- **Related:** [ProbIoU / Faster R-CNN Task 1](/posts/2026-07-10_rotated_faster_rcnn_probiou_dota/) · [v0.1.1 / MMRotate parity](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/) · [optical satellite demo](/posts/2026-09-06_oriented_det_optical_satellite_demo/) · [FCOS vs Oriented R-CNN on the same tile](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/)
+- **Related:** [ProbIoU / Faster R-CNN Task 1](/posts/2026-07-10_rotated_faster_rcnn_probiou_dota/) · [Read the DOTA zoo](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/) · [optical satellite demo](/posts/2026-09-06_oriented_det_optical_satellite_demo/) · [FCOS vs Oriented R-CNN on the same tile](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/)
 - **Previous:** [Oriented mAP](/posts/2026-10-22_oriented_map/)
 - **Next:** [Which oriented detector should you train?](/posts/2026-10-29_which_oriented_detector_to_train/) (29 Oct)
 

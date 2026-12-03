@@ -1,15 +1,15 @@
 ---
-title: "Oriented-Det v0.1.0 is out — sovereign oriented object detection for EO"
+title: "What oriented-det covers: geometry, three detectors, and a training loop"
 author: "Jeff Faudi"
 date: 2026-06-22T09:00:00+07:00
 lastmod: 2026-10-09T08:30:00+07:00
 
-description: "Oriented-det v0.1.0 is on PyPI under Apache 2.0 — a lightweight PyTorch library for rotated object detection in aerial and satellite imagery, with DOTA baselines and pretrained weights."
+description: "What the library covers: rotated boxes, three DOTA baselines, and a training loop you can install. First public release is oriented-det 0.1.0."
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release"]
 
-subtitle: ""
+subtitle: "Rotated boxes, three DOTA baselines, one training loop."
 ---
 
 In [May I announced that Oriented-det was coming](/posts/2026-05-28_introducing_oriented-det_sovereign_oriented_object_detection_for_eo/). Today it is here.
@@ -96,14 +96,14 @@ Later in this series:
 - [Lessons learned on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/) — official Task 1, the leaky eval-val trap, and what transfers to production EO
 - [Deploy in Docker](/posts/2026-10-05_deploy_oriented_det_in_docker/) — a Tile Geo Process service, GeoJSON out
 - [ONNX export without PyTorch](/posts/2026-10-08_onnx_export_without_pytorch/) — inference without a PyTorch stack on the infer box
-- [Oriented-Det v0.4.0](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/) — Rotated RTMDet-S, official Task 1 **77.60%**
+- [Train Rotated RTMDet on DOTA](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/) — official Task 1 **77.60%**
 
 ## Links
 
 - **GitHub**: [github.com/DL4EO/oriented-det](https://github.com/DL4EO/oriented-det) — Apache 2.0
 - **PyPI**: `pip install oriented-det`
 - **Documentation**: [dl4eo.github.io/oriented-det](https://dl4eo.github.io/oriented-det/)
-- **Previous post**: [Oriented-det is coming: sovereign oriented detection for EO](/posts/2026-05-28_introducing_oriented-det_sovereign_oriented_object_detection_for_eo/)
+- **Previous post**: [Why a sovereign oriented detector for Earth observation](/posts/2026-05-28_introducing_oriented-det_sovereign_oriented_object_detection_for_eo/)
 
 If you are evaluating oriented detection for an operational EO system and want to discuss requirements, feel free to reach out.
 

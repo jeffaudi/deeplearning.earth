@@ -141,8 +141,8 @@ DOTA deploy floors are eval-val global F1 − 0.05 (Oriented R-CNN **0.55**, Fas
 ## Links
 
 - [docs — Docker deploy](https://dl4eo.github.io/oriented-det/examples/deploy/) · [`deploy/example/README.md`](https://github.com/DL4EO/oriented-det/blob/main/deploy/example/README.md)
-- [v0.3 release note](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
-- **Previous:** [HRSID](/posts/2026-10-01_hrsid_sar_ship_benchmark/) · [v0.3](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- **Previous:** [Finetune a SAR ship detector on HRSID](/posts/2026-10-01_hrsid_sar_ship_benchmark/) · [Train beyond DOTA](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
 - **Next:** [ONNX export](/posts/2026-10-08_onnx_export_without_pytorch/) (8 Oct)
 
 * * *

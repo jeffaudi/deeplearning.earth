@@ -1,17 +1,17 @@
 ---
-title: "Oriented-Det v0.1.1 — ProbIoU, MMRotate parity, and the updated zoo"
+title: "Read the DOTA zoo: accuracy, throughput, and which weight to download"
 author: "Jeff Faudi"
 date: 2026-07-11T09:00:00+07:00
 lastmod: 2026-10-09T08:30:00+07:00
 
-description: "Oriented-det v0.1.1 is on PyPI — ProbIoU ROI regression, MMRotate-aligned training fixes, a DOTA le90 zoo on official Task 1 led by Oriented R-CNN 1× at 76.73%, and a hands-on harbor-scene demo of the Faster R-CNN throughput pick."
+description: "How to read the DOTA zoo: official Task 1, accuracy versus throughput, and which Hub weight to download. Packaged in oriented-det 0.1.1."
 
 image: "/posts/img/2026-07-11_rotated_faster_rcnn_large_scene_detections.png"
 
 series: ["oriented-det"]
 tags: ["oriented-det", "release", "rotated-faster-rcnn", "inference"]
 
-subtitle: "pip install oriented-det==0.1.1"
+subtitle: "Oriented R-CNN for accuracy. Faster R-CNN for throughput."
 ---
 
 Three weeks after [v0.1.0](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/), [**Oriented-Det v0.1.1**](https://github.com/DL4EO/oriented-det/releases/tag/v0.1.1) is on [PyPI](https://pypi.org/project/oriented-det/0.1.1/) and tagged on GitHub. This is the release that packages the ProbIoU work, closes several MMRotate parity gaps in the training stack, and publishes the eval reports we have been using internally.
@@ -140,7 +140,7 @@ The core design from v0.1.0 is intact: pure Python / PyTorch, no MMCV runtime de
 - **Documentation**: [dl4eo.github.io/oriented-det](https://dl4eo.github.io/oriented-det/)
 - **Pretrained zoo**: [huggingface.co/dl4eo/oriented-det-pretrained](https://huggingface.co/dl4eo/oriented-det-pretrained)
 - **ProbIoU deep dive**: [Rotated Faster R-CNN on DOTA without custom CUDA](/posts/2026-07-10_rotated_faster_rcnn_probiou_dota/)
-- **Previous release**: [Oriented-Det v0.1.0 is out](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
+- **Previous:** [What oriented-det covers: geometry, three detectors, and a training loop](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
 
 * * *
 #### Written on July 11, 2026 by Jeff Faudi.

@@ -159,7 +159,7 @@ Next: [zero-shot ships on a Sentinel-2 tile](/posts/2026-06-25_zero-shot_ship_de
 - [Pretrained weights on Hugging Face](https://huggingface.co/dl4eo/oriented-det-pretrained)
 - [DOTA dataset](https://captain-whu.github.io/DOTA/)
 - [MMRotate](https://github.com/open-mmlab/mmrotate) — the earlier generation this simplifies away
-- **Previous post**: [Oriented R-CNN detections for the 15 DOTA classes](/posts/2026-06-23_oriented_rcnn_detections_for_the_15_dota_classes/) · [Oriented-Det v0.1.0 is out](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
+- **Previous post**: [Oriented R-CNN detections for the 15 DOTA classes](/posts/2026-06-23_oriented_rcnn_detections_for_the_15_dota_classes/) · [What oriented-det covers](/posts/2026-06-22_oriented-det_v0_1_0_sovereign_oriented_object_detection_for_eo/)
 
 * * *
 #### Written on June 24, 2026 by Jeff Faudi.

@@ -1,5 +1,5 @@
 ---
-title: "FAIR1M in oriented-det — 37 classes, and why 36.70% is not a failed train"
+title: "Train 37 classes on FAIR1M, and how to read 36.70%"
 author: "Jeff Faudi"
 date: 2026-09-24T06:00:00+07:00
 lastmod: 2026-10-09T08:30:00+07:00
@@ -87,9 +87,9 @@ The 1× recipe uses unweighted cross-entropy. Loss and mAP were still moving at 
 
 ## Links
 
-- [oriented-det docs — FAIR1M](https://dl4eo.github.io/oriented-det/user-guide/data/#fair1m) · [v0.3 release note](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
+- [oriented-det docs — FAIR1M](https://dl4eo.github.io/oriented-det/user-guide/data/#fair1m) · [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/)
 - [FAIR1M paper (arXiv)](https://arxiv.org/abs/2103.05569)
-- **Previous:** [Oriented-Det v0.3.1](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) · [HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/)
+- **Previous:** [Train beyond DOTA: HRSC, FAIR1M, SSDD, and HRSID](/posts/2026-09-21_oriented-det_v0_3_0_four_datasets_and_onnx/) · [Train a ship detector on HRSC2016](/posts/2026-09-13_hrsc2016_recipes_trains_and_results/)
 - **Next:** [SSDD](/posts/2026-09-28_ssdd_sar_ship_finetune/) (28 Sep)
 
 * * *

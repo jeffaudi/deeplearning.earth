@@ -107,8 +107,8 @@ RTMDet’s only DOTA Hub weight is the 3×. The ResNet families still follow the
 ## Links
 
 - [OSSDD paper](https://arxiv.org/abs/2608.01963) · [Hugging Face](https://huggingface.co/datasets/sylviaHoch/OpenSARShip-Ship-Detection-Dataset) · [RTMDet recipe](https://github.com/DL4EO/oriented-det/blob/main/configs/rotated_rtmdet/README.md)
-- [SSDD](/posts/2026-09-28_ssdd_sar_ship_finetune/) · [HRSID](/posts/2026-10-01_hrsid_sar_ship_benchmark/) · [v0.4.0](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/)
-- **Previous:** [Oriented-Det v0.4.0](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/)
+- [Finetune optical DOTA weights on SSDD SAR ships](/posts/2026-09-28_ssdd_sar_ship_finetune/) · [Finetune a SAR ship detector on HRSID](/posts/2026-10-01_hrsid_sar_ship_benchmark/) · [Train Rotated RTMDet on DOTA](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/)
+- **Previous:** [Train Rotated RTMDet on DOTA](/posts/2026-10-10_oriented-det_v0_4_0_rotated_rtmdet/)
 - **Next:** [le90](/posts/2026-10-19_le90_geometry/) (19 Oct)
 
 * * *

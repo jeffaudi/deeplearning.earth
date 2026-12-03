@@ -1,5 +1,5 @@
 ---
-title: "OrientedDet tutorial — 101 to 111 on GitHub and Kaggle"
+title: "From a first detection to ONNX: eleven lessons"
 author: "Jeff Faudi"
 date: 2026-11-30T06:00:00+07:00
 lastmod: 2026-11-30T06:00:00+07:00
@@ -86,7 +86,7 @@ Quote these. Smokes do not reproduce them.
 - **PyPI**: [pypi.org/project/oriented-det](https://pypi.org/project/oriented-det/)
 - **Pretrained zoo**: [huggingface.co/dl4eo/oriented-det-pretrained](https://huggingface.co/dl4eo/oriented-det-pretrained)
 - [Which detector to train](/posts/2026-10-29_which_oriented_detector_to_train/) · [Lessons on DOTA](/posts/2026-09-17_lessons_learned_on_dota_oriented_det_and_mmrotate_parity/)
-- **Previous:** [Oriented-Det v0.4.2 — YOLO-OBB](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/)
+- **Previous:** [Train YOLO-OBB on DOTA from a COCO trunk](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/)
 
 * * *
 #### Written on November 30, 2026 by Jeff Faudi.

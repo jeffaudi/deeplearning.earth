@@ -159,7 +159,7 @@ Swap the slug and threshold for Faster R-CNN (`0.60`) or FCOS (`0.20`). Keep **`
 - **Demo:** [dl4eo.com/object-detection-optical-satellite](https://dl4eo.com/object-detection-optical-satellite/)
 - [oriented-det on GitHub](https://github.com/DL4EO/oriented-det) · [PyPI](https://pypi.org/project/oriented-det/) · [docs](https://dl4eo.github.io/oriented-det/)
 - [Pretrained zoo](https://huggingface.co/dl4eo/oriented-det-pretrained)
-- **Previous:** [Rotated FCOS vs Oriented R-CNN on macOS](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/) · [Oriented-Det v0.2.0](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/) · [v0.1.1 / MMRotate parity](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/)
+- **Previous:** [Rotated FCOS vs Oriented R-CNN on macOS](/posts/2026-09-02_rotated_fcos_vs_oriented_rcnn_on_macos/) · [Train Rotated FCOS with decoded polygon IoU](/posts/2026-08-28_oriented-det_v0_2_0_rotated_fcos_decoded_riou_and_the_updated_zoo/) · [Read the DOTA zoo](/posts/2026-07-11_oriented-det_v0_1_1_prob_iou_mmrotate_parity_and_the_updated_zoo/)
 
 * * *
 #### Written on September 6, 2026 by Jeff Faudi.
