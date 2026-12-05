@@ -37,6 +37,7 @@ For a short overview of [oriented detection in aerial and satellite images](/ori
 26. [Which oriented detector should you train?](/posts/2026-10-29_which_oriented_detector_to_train/) — RTMDet-S or YOLO-OBB for the speed tier (77.60% / 77.80%); Oriented R-CNN when a diagonal pack needs oriented RoIAlign; Faster R-CNN or FCOS when recall and a cheaper schedule matter more
 27. [Train YOLO-OBB on DOTA from a COCO trunk](/posts/2026-11-23_oriented-det_v0_4_2_yolo_obb/) — official Task 1 77.80% (AP75 52.13), 12× from COCO
 28. [From a first detection to ONNX: eleven lessons](/posts/2026-11-30_oriented_det_tutorial/) — lessons 101–111, on GitHub and Kaggle
+29. [A multi-scale DOTA score is a test protocol](/posts/2026-12-04_dota-multi-scale-and-metrics-alignment/) — SS/SS, MS/SS, MS/MS, and why a higher metric is not always a better detection
 
 **Links**
 
